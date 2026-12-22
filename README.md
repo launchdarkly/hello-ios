@@ -9,8 +9,7 @@ Below, you'll find the build procedure. For more comprehensive instructions, you
 This example targets iOS 15.0 and watchOS 9.0, the minimum deployment targets of the LaunchDarkly iOS SDK 11.6.2 and later.
 
 1. Make sure you have [Xcode](https://itunes.apple.com/us/app/xcode/id497799835?ls=1&mt=12) installed
-1. Make sure you're in this directory and then type `pod install`
-1. Open `hello-ios.xcworkspace` in Xcode
+1. Open `hello-ios.xcworkspace` in Xcode. Xcode fetches the LaunchDarkly iOS SDK through Swift Package Manager.
 1. Set the value of `sdkKey` in `hello-common/LDClientConfigurator.m` to your LaunchDarkly mobile key. If there is an existing boolean feature flag in your LaunchDarkly project that you want to evaluate, set `featureFlagKey` in `hello-ios/ViewController.m` and `hello-watchOS Extension/InterfaceController.m` to the flag key.
 
 ```swift
